@@ -1,0 +1,201 @@
+EmployeeID,Age,Gender,Department,JobRole,MonthlyIncome,YearsAtCompany,JobSatisfaction,WorkLifeBalance,Attrition
+1,50,Female,Sales,Team Lead,103879,18,1,1,No
+2,36,Male,HR,Team Lead,91295,4,2,4,No
+3,29,Male,Sales,Team Lead,108614,8,3,4,No
+4,42,Male,IT,Team Lead,31111,11,1,4,Yes
+5,40,Male,Operations,Analyst,57504,0,1,1,Yes
+6,44,Female,Marketing,Manager,21802,0,2,2,No
+7,32,Male,Operations,Analyst,28155,14,3,2,Yes
+8,32,Female,Operations,Executive,93656,1,3,1,No
+9,45,Female,Sales,Executive,59384,15,1,2,No
+10,57,Male,Finance,Executive,67254,7,1,1,No
+11,45,Male,Sales,Team Lead,41918,12,2,2,No
+12,24,Female,Finance,Executive,105981,0,2,3,Yes
+13,43,Female,IT,Manager,80713,15,3,3,No
+14,23,Female,HR,Analyst,50306,6,4,4,Yes
+15,45,Male,Marketing,Analyst,36646,4,3,3,Yes
+16,51,Female,Operations,Associate,66843,2,1,3,Yes
+17,59,Male,HR,Associate,116601,11,3,3,Yes
+18,23,Male,Marketing,Executive,110735,15,4,1,Yes
+19,42,Female,IT,Analyst,36371,18,2,3,Yes
+20,54,Female,IT,Associate,97371,4,4,3,No
+21,33,Female,Finance,Associate,22049,13,4,4,Yes
+22,43,Female,Sales,Team Lead,51616,4,4,3,No
+23,46,Male,Finance,Team Lead,40932,14,2,3,No
+24,48,Female,IT,Analyst,49855,16,4,2,No
+25,49,Male,HR,Executive,81434,13,4,4,No
+26,37,Male,HR,Analyst,92694,19,4,4,No
+27,36,Male,Operations,Manager,63016,4,1,4,No
+28,24,Female,HR,Executive,27400,11,4,4,Yes
+29,58,Female,Finance,Executive,62642,15,2,4,Yes
+30,28,Female,Finance,Executive,35151,15,4,4,No
+31,42,Male,Sales,Associate,71407,6,4,1,No
+32,30,Female,Operations,Associate,86690,3,2,3,Yes
+33,39,Male,Marketing,Manager,24499,0,4,4,No
+34,25,Female,Sales,Analyst,26295,4,2,3,Yes
+35,46,Female,HR,Manager,79040,9,4,3,No
+36,35,Male,Marketing,Associate,32183,4,2,1,Yes
+37,30,Male,Sales,Team Lead,49299,3,4,4,No
+38,47,Male,HR,Team Lead,32874,1,4,2,No
+39,23,Male,Sales,Analyst,52711,19,1,1,No
+40,41,Female,IT,Executive,25539,9,1,2,Yes
+41,49,Female,HR,Associate,73351,18,4,3,Yes
+42,28,Male,Marketing,Executive,81267,0,4,3,Yes
+43,29,Male,Marketing,Analyst,68354,4,3,1,Yes
+44,56,Male,Finance,Associate,22557,12,2,1,Yes
+45,35,Female,Sales,Executive,58360,3,3,2,No
+46,38,Male,Operations,Analyst,102018,15,1,4,Yes
+47,57,Male,Operations,Manager,22200,15,1,2,No
+48,25,Male,Sales,Executive,88497,1,1,1,Yes
+49,23,Male,IT,Team Lead,66975,16,1,2,No
+50,27,Female,Marketing,Executive,41357,19,4,1,Yes
+51,25,Male,IT,Associate,97505,11,1,2,No
+52,50,Male,Marketing,Associate,22869,17,4,1,No
+53,39,Male,Finance,Executive,81135,2,4,1,No
+54,47,Female,Sales,Associate,70108,0,1,1,No
+55,55,Male,HR,Executive,114179,0,1,4,No
+56,31,Female,Sales,Analyst,110272,18,2,2,No
+57,57,Female,HR,Analyst,58467,10,3,2,Yes
+58,35,Male,Operations,Associate,43328,4,1,2,No
+59,52,Female,HR,Team Lead,111412,11,2,1,Yes
+60,36,Male,HR,Associate,106831,2,2,2,Yes
+61,29,Male,Finance,Manager,23987,0,3,2,Yes
+62,35,Female,Finance,Manager,78871,0,4,1,No
+63,44,Female,HR,Executive,42399,7,1,3,No
+64,42,Female,Operations,Associate,66214,9,3,1,No
+65,37,Female,Operations,Manager,119522,10,1,2,No
+66,39,Female,Finance,Analyst,106416,11,2,1,No
+67,45,Male,Operations,Manager,90271,12,2,3,Yes
+68,47,Female,IT,Executive,64064,11,4,1,No
+69,46,Male,Finance,Analyst,90091,13,2,2,No
+70,50,Male,Operations,Team Lead,60818,1,2,3,Yes
+71,36,Female,Marketing,Manager,65525,18,3,4,No
+72,22,Female,HR,Manager,39830,17,1,2,No
+73,46,Male,HR,Manager,37429,2,1,3,No
+74,28,Female,Operations,Executive,26893,16,3,3,No
+75,30,Male,Sales,Associate,99909,7,4,4,No
+76,45,Male,Operations,Team Lead,67333,9,1,1,Yes
+77,22,Female,Sales,Team Lead,23436,1,2,1,Yes
+78,29,Male,IT,Executive,94290,18,1,2,No
+79,45,Female,IT,Associate,96213,8,2,4,No
+80,32,Male,IT,Team Lead,25895,6,4,1,No
+81,38,Female,Marketing,Manager,39738,3,3,4,No
+82,29,Male,Operations,Associate,50746,17,1,1,No
+83,56,Male,Finance,Associate,69377,12,3,3,Yes
+84,56,Female,Finance,Team Lead,68404,10,1,1,Yes
+85,54,Male,HR,Analyst,74045,3,2,4,Yes
+86,26,Male,IT,Executive,117888,3,3,3,No
+87,49,Female,HR,Executive,59790,9,1,3,Yes
+88,28,Male,HR,Executive,25600,4,2,3,Yes
+89,30,Female,IT,Team Lead,114660,8,3,4,Yes
+90,29,Female,Marketing,Associate,113179,2,3,2,Yes
+91,33,Male,Finance,Manager,60764,16,1,2,No
+92,55,Male,Finance,Executive,94543,2,1,2,Yes
+93,54,Female,Marketing,Analyst,65714,15,1,4,No
+94,44,Male,Finance,Manager,76835,3,2,3,Yes
+95,45,Female,Finance,Analyst,93744,17,1,2,No
+96,58,Male,Sales,Executive,76491,16,3,4,Yes
+97,56,Male,Operations,Executive,38589,6,3,2,Yes
+98,43,Female,Operations,Manager,63484,4,1,1,No
+99,48,Male,Marketing,Manager,102989,11,1,2,No
+100,56,Female,Sales,Associate,56212,16,4,2,No
+101,22,Female,HR,Manager,63525,12,3,3,No
+102,56,Female,Marketing,Associate,67202,2,2,4,No
+103,58,Male,Finance,Manager,52635,8,4,3,Yes
+104,35,Male,Marketing,Executive,83208,16,1,3,Yes
+105,24,Male,HR,Manager,53828,16,1,3,No
+106,22,Female,IT,Manager,38711,19,3,3,Yes
+107,26,Female,Sales,Analyst,23420,15,1,3,No
+108,47,Male,Operations,Associate,116752,12,2,2,Yes
+109,35,Female,Sales,Executive,20301,18,3,3,Yes
+110,48,Male,Operations,Associate,65236,16,1,3,Yes
+111,30,Female,Finance,Team Lead,86235,3,3,4,Yes
+112,36,Male,Operations,Team Lead,74240,11,1,1,No
+113,36,Female,Sales,Associate,85726,8,1,2,Yes
+114,47,Male,IT,Team Lead,30492,18,1,2,No
+115,34,Male,Operations,Manager,26102,11,2,2,Yes
+116,53,Female,Operations,Associate,70336,8,2,3,Yes
+117,53,Male,Sales,Analyst,105314,6,3,3,No
+118,25,Female,IT,Executive,46641,13,1,3,Yes
+119,51,Male,Sales,Associate,54584,19,1,4,No
+120,58,Male,IT,Team Lead,52745,18,2,1,No
+121,44,Female,Finance,Associate,43093,14,1,3,No
+122,36,Male,Operations,Manager,86105,15,2,1,No
+123,50,Female,Finance,Manager,71885,4,1,4,Yes
+124,57,Female,Sales,Analyst,56631,2,3,2,No
+125,34,Female,IT,Team Lead,92991,11,1,3,No
+126,53,Female,HR,Manager,24014,19,1,1,No
+127,28,Male,Sales,Team Lead,31093,3,4,1,Yes
+128,43,Female,IT,Executive,38070,15,2,3,No
+129,49,Male,Finance,Analyst,55777,6,1,2,No
+130,23,Female,Operations,Analyst,76958,12,1,2,Yes
+131,27,Female,Finance,Associate,102074,9,4,2,No
+132,49,Male,IT,Analyst,30729,6,4,4,Yes
+133,49,Male,Marketing,Team Lead,119713,13,2,1,Yes
+134,41,Male,IT,Team Lead,65017,4,4,1,No
+135,51,Female,IT,Team Lead,86320,2,3,1,Yes
+136,32,Male,Finance,Analyst,47751,10,4,4,No
+137,49,Female,Finance,Analyst,98069,10,3,1,Yes
+138,46,Male,IT,Team Lead,74748,17,2,4,No
+139,54,Male,Operations,Manager,25801,14,2,2,No
+140,22,Female,HR,Manager,39190,11,2,3,No
+141,48,Male,Sales,Team Lead,69689,8,2,1,Yes
+142,34,Male,Operations,Associate,70993,9,2,1,No
+143,24,Female,Sales,Manager,49592,11,3,2,Yes
+144,27,Female,Sales,Associate,30647,16,3,3,Yes
+145,29,Male,Marketing,Manager,28716,5,2,4,Yes
+146,48,Female,Finance,Executive,108891,6,4,3,No
+147,30,Male,Operations,Manager,107545,13,1,2,No
+148,58,Female,IT,Analyst,109912,12,2,2,Yes
+149,54,Female,Sales,Executive,90316,7,4,3,Yes
+150,45,Male,Marketing,Associate,22368,9,1,4,Yes
+151,36,Male,Sales,Team Lead,97575,8,2,4,Yes
+152,53,Male,HR,Team Lead,26655,17,2,1,Yes
+153,53,Female,Sales,Associate,90031,1,3,4,No
+154,45,Male,IT,Associate,96429,4,1,3,Yes
+155,33,Male,IT,Analyst,111083,4,1,2,No
+156,23,Male,Marketing,Manager,107922,5,4,1,No
+157,24,Male,HR,Analyst,75766,18,3,1,Yes
+158,58,Female,Finance,Associate,33403,7,3,2,No
+159,38,Female,Finance,Analyst,52097,15,3,4,No
+160,23,Male,IT,Manager,98657,12,3,2,Yes
+161,23,Male,Sales,Team Lead,30966,0,1,4,Yes
+162,49,Male,IT,Manager,119157,19,1,2,No
+163,44,Male,Finance,Analyst,113848,16,2,3,No
+164,58,Male,HR,Manager,72921,6,2,4,No
+165,53,Female,Sales,Executive,69726,12,3,3,No
+166,54,Male,IT,Executive,70300,3,3,1,Yes
+167,22,Male,Finance,Associate,42677,3,3,2,No
+168,40,Female,Finance,Executive,75609,5,2,1,Yes
+169,23,Male,IT,Executive,116825,18,4,1,Yes
+170,47,Male,Finance,Team Lead,76661,11,4,1,No
+171,53,Male,Sales,Analyst,51024,6,2,1,Yes
+172,27,Male,IT,Team Lead,90313,9,2,2,Yes
+173,53,Male,IT,Executive,73006,18,2,1,Yes
+174,25,Male,Finance,Executive,115285,6,2,2,Yes
+175,32,Male,IT,Analyst,35338,2,2,2,No
+176,38,Male,Operations,Associate,88027,12,2,3,No
+177,59,Female,Marketing,Associate,112772,12,3,4,Yes
+178,45,Female,Operations,Manager,100135,17,3,4,Yes
+179,26,Female,Sales,Associate,39508,19,3,2,No
+180,55,Female,Operations,Analyst,23051,7,3,3,Yes
+181,27,Female,Sales,Executive,68747,8,2,2,No
+182,43,Male,IT,Team Lead,107142,6,4,2,Yes
+183,32,Male,IT,Team Lead,107235,0,1,2,Yes
+184,37,Female,HR,Associate,74021,2,2,3,No
+185,54,Male,HR,Manager,86412,12,1,4,Yes
+186,30,Male,HR,Team Lead,78335,16,4,3,Yes
+187,27,Male,IT,Analyst,76179,0,3,1,Yes
+188,37,Female,IT,Associate,52093,5,4,3,Yes
+189,50,Male,IT,Manager,89678,5,2,3,Yes
+190,24,Male,Finance,Executive,100738,11,3,3,No
+191,41,Female,Finance,Analyst,59734,12,2,3,Yes
+192,57,Male,HR,Team Lead,92615,12,3,4,Yes
+193,40,Male,IT,Executive,93523,14,1,1,Yes
+194,47,Male,IT,Associate,114476,15,1,4,Yes
+195,24,Male,HR,Executive,37019,10,1,4,No
+196,40,Female,Marketing,Team Lead,103613,4,4,3,Yes
+197,41,Male,Operations,Associate,111794,3,2,2,Yes
+198,53,Female,IT,Associate,106672,2,4,2,No
+199,28,Female,Marketing,Team Lead,93847,18,1,4,No
+200,54,Female,HR,Manager,102750,19,2,4,No
